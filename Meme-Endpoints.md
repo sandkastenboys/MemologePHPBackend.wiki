@@ -5,7 +5,8 @@
 {	
 	 "token": "str",
 	 "tags": ["str"],
- 	 "link": "str"
+ 	 "link": "str",
+        "name": "str"
 }
 ```
 ```json
@@ -27,6 +28,7 @@ Possible Error Messages:
 {	
 	"token": "str",
 	"tags": ["str"],
+       "name": "str",
 	"image": "file"
 }
 ```
